@@ -2,7 +2,7 @@
 
 ## **Goal**
 
-The goal of the project is to implement and develop smart environment monitoring station using beaglebone green develepment board with the two sensors (temperature and light sensor).Application of the project is to concurrently monitor two sensors using the same I2C bus and log the data. Also there would be provision for extrenal system or task to querry/monitor the status of the system. The external interface would query the state of system using preferably a socket based protocol.
+The goal of the project is to implement and develop smart environment monitoring station using beaglebone green development board with the two sensors (temperature and light sensor).Application of the project is to concurrently monitor two sensors using the same I2C bus and log the data. Also there would be provision for extrenal system or task to query/monitor the status of the system. The external interface would query the state of system using preferably a socket based protocol.
 
 ## **Motivation**
 The project is intended to use the concepts that I have learnt in the course of Advanced Embedded System Design.<br />
