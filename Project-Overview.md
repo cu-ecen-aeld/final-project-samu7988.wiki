@@ -7,11 +7,11 @@ The goal of the project is to implement and develop smart environment monitoring
 ## **Motivation**
 The project is intended to use the concepts that I have learnt in the course of Advanced Embedded System Design.<br />
 It will give me an opportunity to get a hands-on experience on implementing the theoretical concepts taught in the class and explore various hurdles that are encountered during its implementation.
-Following are the learnings that I have learnt:<br />
-1)Write a C program using pthreads in user space <br />
-2)cross-compilation using buildroot toolchain<br />
-3)interprocess communication <br />
-4) use of synchronization primitives.<br />
+Following are the learnings that I will learn by the end of the project:<br />
+1) Understand how to use Inter process communication method such as Queues/sockets <br />
+2) Use cross-compilation toolchain like buildroot <br />
+3) Implementing I2C driver for temperature and light sensor <br />
+4) Implement startup test for testing the functionality of entire system.<br />
 
 ## **Hardware Block Diagram**
 ![alt text](https://github.com/cu-ecen-aeld/final-project-samu7988/blob/main/Hardware_Block_Diagram.png)
