@@ -17,10 +17,10 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :x:  | Sayali              | [Buildroot Environment Setup](https://github.com/cu-ecen-aeld/final-project-samu7988) |
-| Sprint 1     | :x:       | Sayali              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:       | Sayali              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
+| Sprint 1     | :x:  | Sayali              | Setup I2C driver|
+| Sprint 1     | :x:  | Sayali              | Test basic temperature sensor functionality|
+| Sprint 1     | :x:  | Sayali              | Test basic light sensor functionality|
+| Sprint 1     | :x:  | Sayali              | Implement all threads: Temperature, light, socket, and logger|
+| Sprint 1     | :x:  | Sayali              | Implement mutex for synchronization|
 
-| Sprint 1     | :x:       | Sayali              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-
-| Sprint 1     | :x:       | Sayali              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
 
