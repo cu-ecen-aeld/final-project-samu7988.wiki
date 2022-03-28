@@ -1,1 +1,1 @@
-Link to schedule page
+[template](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Final-Project-Assignment-Schedule-Page-Tempate)Link to schedule page
