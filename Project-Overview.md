@@ -70,3 +70,4 @@ Following are the learnings that I will learn by the end of the project:<br />
  Sayali Mule
  
  # **Scheduled Page**
+[Click here to go to schedule page](https://github.com/cu-ecen-aeld/final-project-samu7988/wiki/Project-Schedule)
