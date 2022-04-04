@@ -17,8 +17,8 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_plus_sign:  | Sayali              | [Order all external sensor and solder](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/4) |
-| Sprint 1     | :heavy_plus_sign:  | Sayali              | [Load basic Hello world program cross compiled for Beaglebone through buildroot to verify working](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/3)|
-| Sprint 1     | :heavy_plus_sign:  | Sayali              | [FLash linux image on Beaglebone green](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/1)|
+| Sprint 1     | :red_circle:  | Sayali              | [Load basic Hello world program cross compiled for Beaglebone through buildroot to verify working](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/3)|
+| Sprint 1     | :red_circle:  | Sayali              | [FLash linux image on Beaglebone green](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/1)|
 | Sprint 2     | :x:  | Sayali              | [Test basic temperature sensor functionality](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/2)|
 | Sprint 2     | :x:  | Sayali              | [Test basic light sensor functionality](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/2)|
 | Sprint 2     | :x:  | Sayali              | Implement timer for periodic collection of sensor values|
