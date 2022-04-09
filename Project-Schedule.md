@@ -22,7 +22,7 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_plus_sign:  | Sayali              | [Add I2c package to buildroot and verify it ](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/2)|
 | Sprint 2     | :x:  | Sayali              | [Test basic temperature sensor functionality](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/2)|
 | Sprint 2     | :x:  | Sayali              | [Test basic light sensor functionality](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/2)|
-| Sprint 3    | :x:  | Sayali              | Implement timer for periodic collection of sensor values|
+| Sprint 3    | :x:  | Sayali              | [Implement timer for periodic collection of sensor values](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/7)|
 | Sprint 3     | :x:  | Sayali              | Implement all threads: Temperature, light, socket, and logger|
 | Sprint 3     | :x:  | Sayali              | Implement mutex for synchronization|
 | Sprint 4     | :x:  | Sayali              | Startup test and integration testing|
