@@ -60,7 +60,7 @@ Following are the learnings that I will learn by the end of the project:<br />
  
  # **Source Code Organization**
  1) [Buildroot repository](https://github.com/cu-ecen-aeld/final-project-samu7988)
- 2) [Smart Environmental monitoring system application repository] TBD
+ 2) [Smart Environmental monitoring system application repository](https://github.com/samu7988/Smart_enviroment_monitoring)
  
  
  
