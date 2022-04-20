@@ -23,10 +23,10 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:  | Sayali              | [Test basic temperature sensor functionality](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/8)|
 | Sprint 2     | :heavy_check_mark:  | Sayali              | [Test basic light sensor functionality](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/8)|
 | Sprint 3    | :heavy_check_mark:  | Sayali              | [Implement timer for periodic collection of sensor values](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/7)|
-| Sprint 3    | :heavy_plus_sign:  | Sayali              | [Implement client-server functionality](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/11)|
+| Sprint 3    | :heavy_check_mark:  | Sayali              | [Implement client-server functionality](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/11)|
 | Sprint 3     | :heavy_check_mark:  | Sayali              | [Implement all threads: Temperature, light, socket, and logger](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/12)|
 | Sprint 3     | :heavy_check_mark:  | Sayali              | [Implement mutex for synchronization](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/13)|
-| Sprint 4     | :x:  | Sayali              | Startup test and integration testing|
+| Sprint 4     | :heavy_check_mark:  | Sayali              | [Startup test and integration testing](https://github.com/cu-ecen-aeld/final-project-samu7988/issues/14)|
 
 
 
